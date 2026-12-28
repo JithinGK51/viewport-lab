@@ -1,0 +1,263 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "Prévisualisez n'importe quel site sur de vrais cadres d'appareils et détectez les bugs responsives."
+  },
+  "urlPlaceholder": {
+    "message": "Entrez une URL à prévisualiser…"
+  },
+  "addDevice": {
+    "message": "Ajouter un appareil"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "theme": {
+    "message": "Thème"
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "darkTheme": {
+    "message": "Sombre"
+  },
+  "lightTheme": {
+    "message": "Clair"
+  },
+  "reload": {
+    "message": "Tout recharger"
+  },
+  "screenshot": {
+    "message": "Capturer tous les cadres"
+  },
+  "zoomIn": {
+    "message": "Zoom avant"
+  },
+  "zoomOut": {
+    "message": "Zoom arrière"
+  },
+  "frameReload": {
+    "message": "Recharger"
+  },
+  "frameRotate": {
+    "message": "Pivoter"
+  },
+  "frameRemove": {
+    "message": "Supprimer"
+  },
+  "frameScreenshot": {
+    "message": "Capture"
+  },
+  "frameQuickSwitch": {
+    "message": "Changer d'appareil"
+  },
+  "quickAdd": {
+    "message": "Ajout rapide"
+  },
+  "breakpointRuler": {
+    "message": "Points d'arrêt"
+  },
+  "favorites": {
+    "message": "Favoris"
+  },
+  "noFavorites": {
+    "message": "Aucun favori — cliquez sur l'étoile pour épingler un appareil."
+  },
+  "search": {
+    "message": "Rechercher des appareils…"
+  },
+  "customDevice": {
+    "message": "+ Appareil personnalisé"
+  },
+  "customDeviceName": {
+    "message": "Nom de l'appareil"
+  },
+  "customDeviceWidth": {
+    "message": "Largeur (px)"
+  },
+  "customDeviceHeight": {
+    "message": "Hauteur (px)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "Ajouter personnalisé"
+  },
+  "noFrames": {
+    "message": "Aucun cadre d'appareil"
+  },
+  "noFramesHint": {
+    "message": "Cliquez sur Ajouter un appareil pour prévisualiser sur plusieurs écrans."
+  },
+  "frameBlocked": {
+    "message": "Ce site ne peut pas être prévisualisé dans un cadre."
+  },
+  "frameBlockedHint": {
+    "message": "La page refuse d'être intégrée. Essayez une autre URL ou vérifiez le contenu mixte."
+  },
+  "website": {
+    "message": "Site web"
+  },
+  "contactSupport": {
+    "message": "Contact et support"
+  },
+  "helpTitle": {
+    "message": "Fonctionnement des boutons"
+  },
+  "shortcutsTitle": {
+    "message": "Raccourcis clavier"
+  },
+  "pauseAutoReload": {
+    "message": "Mettre en pause le rechargement auto"
+  },
+  "resumeAutoReload": {
+    "message": "Reprendre le rechargement auto"
+  },
+  "syncScroll": {
+    "message": "Synchroniser le défilement entre cadres"
+  },
+  "settingsTitle": {
+    "message": "Paramètres"
+  },
+  "appearance": {
+    "message": "Apparence"
+  },
+  "darkMode": {
+    "message": "Mode sombre"
+  },
+  "about": {
+    "message": "À propos"
+  },
+  "onboarding1Title": {
+    "message": "Bienvenue sur Viewport Lab"
+  },
+  "onboarding1Body": {
+    "message": "Prévisualisez n'importe quel site côte à côte sur des appareils réels."
+  },
+  "onboarding2Title": {
+    "message": "Ajouter des cadres"
+  },
+  "onboarding2Body": {
+    "message": "Cliquez sur \"Ajouter un appareil\" pour choisir parmi smartphones, tablettes et écrans."
+  },
+  "onboarding3Title": {
+    "message": "Entrez une URL"
+  },
+  "onboarding3Body": {
+    "message": "Saisissez une URL dans la barre supérieure et appuyez sur Entrée pour charger tous les cadres."
+  },
+  "next": {
+    "message": "Suivant"
+  },
+  "done": {
+    "message": "Terminé"
+  },
+  "skip": {
+    "message": "Passer"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "allDevices": {
+    "message": "Tous les appareils"
+  },
+  "quickSwitch": {
+    "message": "Changement rapide"
+  },
+  "quickSwitchTitle": {
+    "message": "Changer de préréglage"
+  },
+  "switchMode": {
+    "message": "Basculer"
+  },
+  "addMode": {
+    "message": "Ajouter"
+  },
+  "switchActive": {
+    "message": "Changer le cadre actif"
+  },
+  "switchAll": {
+    "message": "Changer tous les cadres"
+  },
+  "switchScopeActive": {
+    "message": "Actif"
+  },
+  "switchScopeAll": {
+    "message": "Tous"
+  },
+  "activeFrame": {
+    "message": "Cadre actif"
+  },
+  "resetDefault": {
+    "message": "Rétablir les appareils par défaut (Ctrl+Maj+R)"
+  },
+  "syncShort": {
+    "message": "Synchroniser"
+  },
+  "captureShort": {
+    "message": "Capturer"
+  },
+  "openSample": {
+    "message": "Ouvrir le site exemple"
+  },
+  "fit": {
+    "message": "Ajuster les aperçus"
+  },
+  "preview": {
+    "message": "Prévisualiser l’URL"
+  },
+  "tabsShort": {
+    "message": "Onglets"
+  },
+  "chooseTab": {
+    "message": "Afficher un onglet ouvert"
+  },
+  "noTabs": {
+    "message": "Aucun résultat"
+  },
+  "frameHint": {
+    "message": "Aperçu indisponible. Ce site peut bloquer son intégration."
+  },
+  "openWindow": {
+    "message": "Ouvrir à part"
+  },
+  "focusWindow": {
+    "message": "Voir la fenêtre"
+  },
+  "windowSize": {
+    "message": "Fenêtre"
+  },
+  "retry": {
+    "message": "Réessayer"
+  },
+  "newTab": {
+    "message": "Nouvel onglet"
+  },
+  "showFrame": {
+    "message": "Voir le cadre"
+  },
+  "searchTabs": {
+    "message": "Rechercher un titre ou un domaine"
+  },
+  "openSidebar": {
+    "message": "Ouvrir le panneau latéral"
+  },
+  "useTab": {
+    "message": "Onglet actif"
+  },
+  "workspace": {
+    "message": "Ouvrir l’espace complet"
+  },
+  "fitAll": {
+    "message": "Tout afficher"
+  },
+  "fitWidth": {
+    "message": "Ajuster la largeur"
+  },
+  "needSite": {
+    "message": "Ouvrez un site ou saisissez son adresse."
+  }
+}

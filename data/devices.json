@@ -1,0 +1,29 @@
+{
+  "iPhone": [
+    { "name": "iPhone 17 Pro Max", "width": 440, "height": 956, "dpr": 3 },
+    { "name": "iPhone Air",        "width": 420, "height": 912, "dpr": 3 },
+    { "name": "iPhone 16 Pro",     "width": 402, "height": 874, "dpr": 3 },
+    { "name": "iPhone 13 Pro",     "width": 390, "height": 844, "dpr": 3 },
+    { "name": "iPhone 11 Pro",     "width": 375, "height": 812, "dpr": 3 },
+    { "name": "iPhone 11",         "width": 414, "height": 896, "dpr": 2 },
+    { "name": "iPhone XS Max",     "width": 414, "height": 896, "dpr": 3 },
+    { "name": "iPhone SE",         "width": 320, "height": 568, "dpr": 2 },
+    { "name": "iPhone 5",          "width": 320, "height": 568, "dpr": 2 }
+  ],
+  "Android": [
+    { "name": "Pixel 6 Pro",      "width": 412, "height": 892, "dpr": 3.5 },
+    { "name": "Pixel 5",          "width": 393, "height": 851, "dpr": 2.75 },
+    { "name": "Galaxy S22 Ultra", "width": 412, "height": 883, "dpr": 3.5 }
+  ],
+  "Tablets": [
+    { "name": "iPad Pro 12.9\"", "width": 1024, "height": 1366, "dpr": 2 },
+    { "name": "iPad Air",        "width": 820,  "height": 1180, "dpr": 2 },
+    { "name": "iPad Mini",       "width": 768,  "height": 1024, "dpr": 2 }
+  ],
+  "Monitors": [
+    { "name": "Desktop (1280x800)",   "width": 1280, "height": 800,  "dpr": 1 },
+    { "name": "Laptop (1440x900)",    "width": 1440, "height": 900,  "dpr": 1 },
+    { "name": "Desktop (1920x1080)",  "width": 1920, "height": 1080, "dpr": 1 },
+    { "name": "4K (2560x1440)",       "width": 2560, "height": 1440, "dpr": 1 }
+  ]
+}

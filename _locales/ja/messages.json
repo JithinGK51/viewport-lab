@@ -1,0 +1,263 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "実機の端末フレームでサイトを同時プレビューし、公開前にレスポンシブの不具合を発見します。"
+  },
+  "urlPlaceholder": {
+    "message": "プレビューするURLを入力…"
+  },
+  "addDevice": {
+    "message": "端末を追加"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "language": {
+    "message": "言語"
+  },
+  "darkTheme": {
+    "message": "ダーク"
+  },
+  "lightTheme": {
+    "message": "ライト"
+  },
+  "reload": {
+    "message": "すべて再読み込み"
+  },
+  "screenshot": {
+    "message": "全フレームをキャプチャ"
+  },
+  "zoomIn": {
+    "message": "拡大"
+  },
+  "zoomOut": {
+    "message": "縮小"
+  },
+  "frameReload": {
+    "message": "再読み込み"
+  },
+  "frameRotate": {
+    "message": "回転"
+  },
+  "frameRemove": {
+    "message": "削除"
+  },
+  "frameScreenshot": {
+    "message": "スクリーンショット"
+  },
+  "frameQuickSwitch": {
+    "message": "端末を切り替え"
+  },
+  "quickAdd": {
+    "message": "クイック追加"
+  },
+  "breakpointRuler": {
+    "message": "ブレークポイント"
+  },
+  "favorites": {
+    "message": "お気に入り"
+  },
+  "noFavorites": {
+    "message": "お気に入りはまだありません — スターを付けて固定します。"
+  },
+  "search": {
+    "message": "端末を検索…"
+  },
+  "customDevice": {
+    "message": "+ カスタム端末"
+  },
+  "customDeviceName": {
+    "message": "端末名"
+  },
+  "customDeviceWidth": {
+    "message": "幅 (px)"
+  },
+  "customDeviceHeight": {
+    "message": "高さ (px)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "追加"
+  },
+  "noFrames": {
+    "message": "端末フレームがまだありません"
+  },
+  "noFramesHint": {
+    "message": "「端末を追加」をクリックして、複数端末でのプレビューを開始してください。"
+  },
+  "frameBlocked": {
+    "message": "このサイトはフレーム内でプレビューできません。"
+  },
+  "frameBlockedHint": {
+    "message": "ページの埋め込みが拒否されました。別のURLを試すか混合コンテンツをご確認ください。"
+  },
+  "website": {
+    "message": "ウェブサイト"
+  },
+  "contactSupport": {
+    "message": "お問い合わせとサポート"
+  },
+  "helpTitle": {
+    "message": "各ボタンの機能"
+  },
+  "shortcutsTitle": {
+    "message": "キーボードショートカット"
+  },
+  "pauseAutoReload": {
+    "message": "自動再読み込みを一時停止"
+  },
+  "resumeAutoReload": {
+    "message": "自動再読み込みを再開"
+  },
+  "syncScroll": {
+    "message": "フレーム間でスクロールを同期"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "appearance": {
+    "message": "外観"
+  },
+  "darkMode": {
+    "message": "ダークモード"
+  },
+  "about": {
+    "message": "概要"
+  },
+  "onboarding1Title": {
+    "message": "Viewport Lab へようこそ"
+  },
+  "onboarding1Body": {
+    "message": "実機の端末フレームを並べてサイトをプレビューし、リリース前に不具合をチェックします。"
+  },
+  "onboarding2Title": {
+    "message": "端末フレームの追加"
+  },
+  "onboarding2Body": {
+    "message": "「端末を追加」をクリックして、スマートフォン、タブレット、モニターから選択できます。"
+  },
+  "onboarding3Title": {
+    "message": "URLを入力"
+  },
+  "onboarding3Body": {
+    "message": "上部のバーにURLを入力してEnterキーを押すと、全フレームに即座に読み込まれます。"
+  },
+  "next": {
+    "message": "次へ"
+  },
+  "done": {
+    "message": "完了"
+  },
+  "skip": {
+    "message": "スキップ"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "allDevices": {
+    "message": "すべての端末"
+  },
+  "quickSwitch": {
+    "message": "クイックスイッチ"
+  },
+  "quickSwitchTitle": {
+    "message": "プリセットを切り替え"
+  },
+  "switchMode": {
+    "message": "切り替え"
+  },
+  "addMode": {
+    "message": "追加"
+  },
+  "switchActive": {
+    "message": "アクティブフレームを切り替え"
+  },
+  "switchAll": {
+    "message": "全フレームを切り替え"
+  },
+  "switchScopeActive": {
+    "message": "アクティブ"
+  },
+  "switchScopeAll": {
+    "message": "すべて"
+  },
+  "activeFrame": {
+    "message": "アクティブフレーム"
+  },
+  "resetDefault": {
+    "message": "デフォルトデバイスにリセット (Ctrl+Shift+R)"
+  },
+  "syncShort": {
+    "message": "スクロール同期"
+  },
+  "captureShort": {
+    "message": "撮影"
+  },
+  "openSample": {
+    "message": "サンプルサイトを開く"
+  },
+  "fit": {
+    "message": "全体を表示"
+  },
+  "preview": {
+    "message": "URLをプレビュー"
+  },
+  "tabsShort": {
+    "message": "タブ"
+  },
+  "chooseTab": {
+    "message": "開いているタブを選択"
+  },
+  "noTabs": {
+    "message": "該当するタブがありません"
+  },
+  "frameHint": {
+    "message": "プレビューできません。埋め込みがブロックされた可能性があります。"
+  },
+  "openWindow": {
+    "message": "別窓で開く"
+  },
+  "focusWindow": {
+    "message": "窓を表示"
+  },
+  "windowSize": {
+    "message": "ウィンドウ"
+  },
+  "retry": {
+    "message": "再試行"
+  },
+  "newTab": {
+    "message": "新しいタブ"
+  },
+  "showFrame": {
+    "message": "枠を表示"
+  },
+  "searchTabs": {
+    "message": "タイトルまたはドメインで検索"
+  },
+  "openSidebar": {
+    "message": "サイドバーを開く"
+  },
+  "useTab": {
+    "message": "現在のタブ"
+  },
+  "workspace": {
+    "message": "ワークスペースを開く"
+  },
+  "fitAll": {
+    "message": "全体を表示"
+  },
+  "fitWidth": {
+    "message": "幅に合わせる"
+  },
+  "needSite": {
+    "message": "サイトを開くかアドレスを入力してください。"
+  }
+}

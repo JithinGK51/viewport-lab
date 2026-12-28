@@ -1,0 +1,260 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "Visualize qualquer site em molduras de dispositivos reais e encontre bugs responsivos antes de publicar."
+  },
+  "urlPlaceholder": {
+    "message": "Insira uma URL para visualizar…"
+  },
+  "addDevice": {
+    "message": "Adicionar dispositivo"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "darkTheme": {
+    "message": "Escuro"
+  },
+  "lightTheme": {
+    "message": "Claro"
+  },
+  "reload": {
+    "message": "Recarregar tudo"
+  },
+  "screenshot": {
+    "message": "Capturar todas as molduras"
+  },
+  "zoomIn": {
+    "message": "Aumentar zoom"
+  },
+  "zoomOut": {
+    "message": "Diminuir zoom"
+  },
+  "frameReload": {
+    "message": "Recarregar"
+  },
+  "frameRotate": {
+    "message": "Girar"
+  },
+  "frameRemove": {
+    "message": "Remover"
+  },
+  "frameScreenshot": {
+    "message": "Captura de tela"
+  },
+  "frameQuickSwitch": {
+    "message": "Trocar dispositivo"
+  },
+  "quickAdd": {
+    "message": "Adição rápida"
+  },
+  "breakpointRuler": {
+    "message": "Pontos de interrupção"
+  },
+  "favorites": {
+    "message": "Favoritos"
+  },
+  "noFavorites": {
+    "message": "Nenhum favorito ainda — marque com uma estrela para fixar aqui."
+  },
+  "search": {
+    "message": "Buscar dispositivos…"
+  },
+  "customDevice": {
+    "message": "+ Dispositivo personalizado"
+  },
+  "customDeviceName": {
+    "message": "Nome do dispositivo"
+  },
+  "customDeviceWidth": {
+    "message": "Largura (px)"
+  },
+  "customDeviceHeight": {
+    "message": "Altura (px)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "Adicionar"
+  },
+  "noFrames": {
+    "message": "Nenhuma moldura de dispositivo ainda"
+  },
+  "noFramesHint": {
+    "message": "Clique em Adicionar dispositivo para iniciar a visualização em múltiplos dispositivos."
+  },
+  "frameBlocked": {
+    "message": "Este site não pode ser visualizado na moldura."
+  },
+  "frameBlockedHint": {
+    "message": "A página recusou ser incorporada. Tente outra URL ou verifique conteúdos mistos."
+  },
+  "website": {
+    "message": "Site"
+  },
+  "contactSupport": {
+    "message": "Contato e suporte"
+  },
+  "helpTitle": {
+    "message": "O que os botões fazem"
+  },
+  "shortcutsTitle": {
+    "message": "Atalhos do teclado"
+  },
+  "pauseAutoReload": {
+    "message": "Pausar recarregamento automático"
+  },
+  "resumeAutoReload": {
+    "message": "Retomar recarregamento automático"
+  },
+  "syncScroll": {
+    "message": "Sincronizar rolagem entre molduras"
+  },
+  "settingsTitle": {
+    "message": "Configurações"
+  },
+  "appearance": {
+    "message": "Aparência"
+  },
+  "darkMode": {
+    "message": "Modo escuro"
+  },
+  "about": {
+    "message": "Sobre"
+  },
+  "onboarding1Title": {
+    "message": "Bem-vindo ao Viewport Lab"
+  },
+  "onboarding1Body": {
+    "message": "Visualize qualquer site lado a lado em molduras de dispositivos reais."
+  },
+  "onboarding2Title": {
+    "message": "Adicionar molduras"
+  },
+  "onboarding2Body": {
+    "message": "Clique em \"Adicionar dispositivo\" para escolher entre celulares, tablets e monitores."
+  },
+  "onboarding3Title": {
+    "message": "Insira uma URL"
+  },
+  "onboarding3Body": {
+    "message": "Digite uma URL na barra superior e pressione Enter para carregar em todas as molduras ativas."
+  },
+  "next": {
+    "message": "Avançar"
+  },
+  "done": {
+    "message": "Concluir"
+  },
+  "skip": {
+    "message": "Pular"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "allDevices": {
+    "message": "Todos os dispositivos"
+  },
+  "quickSwitch": {
+    "message": "Troca rápida"
+  },
+  "quickSwitchTitle": {
+    "message": "Alternar predefinição"
+  },
+  "switchMode": {
+    "message": "Alternar"
+  },
+  "addMode": {
+    "message": "Adicionar"
+  },
+  "switchActive": {
+    "message": "Alternar quadro ativo"
+  },
+  "switchAll": {
+    "message": "Alternar todos os quadros"
+  },
+  "switchScopeActive": {
+    "message": "Ativo"
+  },
+  "switchScopeAll": {
+    "message": "Todos"
+  },
+  "activeFrame": {
+    "message": "Quadro ativo"
+  },
+  "syncShort": {
+    "message": "Sincronizar"
+  },
+  "captureShort": {
+    "message": "Capturar"
+  },
+  "openSample": {
+    "message": "Abrir site de exemplo"
+  },
+  "fit": {
+    "message": "Ajustar visualizações"
+  },
+  "preview": {
+    "message": "Visualizar URL"
+  },
+  "tabsShort": {
+    "message": "Abas"
+  },
+  "chooseTab": {
+    "message": "Visualizar uma aba aberta"
+  },
+  "noTabs": {
+    "message": "Nenhuma aba encontrada"
+  },
+  "frameHint": {
+    "message": "Prévia indisponível. O site pode bloquear a incorporação."
+  },
+  "openWindow": {
+    "message": "Abrir janela"
+  },
+  "focusWindow": {
+    "message": "Ver janela"
+  },
+  "windowSize": {
+    "message": "Janela"
+  },
+  "retry": {
+    "message": "Tentar de novo"
+  },
+  "newTab": {
+    "message": "Nova aba"
+  },
+  "showFrame": {
+    "message": "Ver quadro"
+  },
+  "searchTabs": {
+    "message": "Pesquisar por título ou domínio"
+  },
+  "openSidebar": {
+    "message": "Abrir painel lateral"
+  },
+  "useTab": {
+    "message": "Usar aba atual"
+  },
+  "workspace": {
+    "message": "Abrir área de trabalho"
+  },
+  "fitAll": {
+    "message": "Ajustar dispositivo"
+  },
+  "fitWidth": {
+    "message": "Ajustar largura"
+  },
+  "needSite": {
+    "message": "Abra um site ou digite o endereço."
+  }
+}

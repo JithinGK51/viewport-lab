@@ -1,0 +1,263 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "Preview any site across real device frames and catch responsive bugs before you ship."
+  },
+  "urlPlaceholder": {
+    "message": "Enter a URL to preview…"
+  },
+  "addDevice": {
+    "message": "Add Device"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "darkTheme": {
+    "message": "Dark"
+  },
+  "lightTheme": {
+    "message": "Light"
+  },
+  "reload": {
+    "message": "Reload All"
+  },
+  "screenshot": {
+    "message": "Capture All Frames"
+  },
+  "zoomIn": {
+    "message": "Zoom In"
+  },
+  "zoomOut": {
+    "message": "Zoom Out"
+  },
+  "frameReload": {
+    "message": "Reload"
+  },
+  "frameRotate": {
+    "message": "Rotate"
+  },
+  "frameRemove": {
+    "message": "Remove"
+  },
+  "frameScreenshot": {
+    "message": "Screenshot"
+  },
+  "frameQuickSwitch": {
+    "message": "Switch Device"
+  },
+  "quickAdd": {
+    "message": "Quick Add"
+  },
+  "breakpointRuler": {
+    "message": "Breakpoints"
+  },
+  "favorites": {
+    "message": "Favorites"
+  },
+  "noFavorites": {
+    "message": "No favorites yet — star a device to pin it here."
+  },
+  "search": {
+    "message": "Search devices…"
+  },
+  "customDevice": {
+    "message": "+ Custom Device"
+  },
+  "customDeviceName": {
+    "message": "Device name"
+  },
+  "customDeviceWidth": {
+    "message": "Width (px)"
+  },
+  "customDeviceHeight": {
+    "message": "Height (px)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "Add Custom"
+  },
+  "noFrames": {
+    "message": "No device frames yet"
+  },
+  "noFramesHint": {
+    "message": "Click Add Device to start previewing your site across multiple devices."
+  },
+  "frameBlocked": {
+    "message": "This site can't be previewed in-frame."
+  },
+  "frameBlockedHint": {
+    "message": "The page refused to be embedded. Try a different URL, or check for mixed-content issues."
+  },
+  "website": {
+    "message": "Website"
+  },
+  "contactSupport": {
+    "message": "Contact & Support"
+  },
+  "helpTitle": {
+    "message": "What the buttons do"
+  },
+  "shortcutsTitle": {
+    "message": "Keyboard Shortcuts"
+  },
+  "pauseAutoReload": {
+    "message": "Pause auto-reload"
+  },
+  "resumeAutoReload": {
+    "message": "Resume auto-reload"
+  },
+  "syncScroll": {
+    "message": "Sync scroll across frames"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "appearance": {
+    "message": "Appearance"
+  },
+  "darkMode": {
+    "message": "Dark Mode"
+  },
+  "about": {
+    "message": "About"
+  },
+  "onboarding1Title": {
+    "message": "Welcome to Viewport Lab"
+  },
+  "onboarding1Body": {
+    "message": "Preview any site across real device frames — side by side — to catch responsive bugs before shipping."
+  },
+  "onboarding2Title": {
+    "message": "Add Device Frames"
+  },
+  "onboarding2Body": {
+    "message": "Click Add Device to pick from phones, tablets, and monitors, or create a custom size."
+  },
+  "onboarding3Title": {
+    "message": "Enter a URL"
+  },
+  "onboarding3Body": {
+    "message": "Type any URL in the bar and press Enter — all active frames will load it instantly."
+  },
+  "next": {
+    "message": "Next"
+  },
+  "done": {
+    "message": "Done"
+  },
+  "skip": {
+    "message": "Skip"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "allDevices": {
+    "message": "All Devices"
+  },
+  "quickSwitch": {
+    "message": "Quick Switch"
+  },
+  "quickSwitchTitle": {
+    "message": "Quick Switch Preset"
+  },
+  "switchMode": {
+    "message": "Switch"
+  },
+  "addMode": {
+    "message": "Add"
+  },
+  "switchActive": {
+    "message": "Switch Active Frame"
+  },
+  "switchAll": {
+    "message": "Switch All Frames"
+  },
+  "switchScopeActive": {
+    "message": "Active"
+  },
+  "switchScopeAll": {
+    "message": "All"
+  },
+  "activeFrame": {
+    "message": "Active Frame"
+  },
+  "resetDefault": {
+    "message": "Reset to default devices (Ctrl+Shift+R)"
+  },
+  "syncShort": {
+    "message": "Sync scroll"
+  },
+  "captureShort": {
+    "message": "Capture"
+  },
+  "openSample": {
+    "message": "Open sample site"
+  },
+  "fit": {
+    "message": "Fit previews"
+  },
+  "preview": {
+    "message": "Preview URL"
+  },
+  "tabsShort": {
+    "message": "Tabs"
+  },
+  "chooseTab": {
+    "message": "Preview an open tab"
+  },
+  "noTabs": {
+    "message": "No matching web tabs"
+  },
+  "frameHint": {
+    "message": "Preview unavailable. This site may block embedding."
+  },
+  "openWindow": {
+    "message": "Open window"
+  },
+  "focusWindow": {
+    "message": "Focus window"
+  },
+  "windowSize": {
+    "message": "Window"
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "newTab": {
+    "message": "New tab"
+  },
+  "showFrame": {
+    "message": "Show frame"
+  },
+  "searchTabs": {
+    "message": "Search by title or domain"
+  },
+  "openSidebar": {
+    "message": "Open sidebar"
+  },
+  "useTab": {
+    "message": "Use current tab"
+  },
+  "workspace": {
+    "message": "Open full workspace"
+  },
+  "fitAll": {
+    "message": "Fit device"
+  },
+  "fitWidth": {
+    "message": "Fit width"
+  },
+  "needSite": {
+    "message": "Open a website or enter its address."
+  }
+}

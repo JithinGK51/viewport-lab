@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Viewport Lab</title>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/workspace.css">
+  <link rel="stylesheet" href="styles/sidebar.css">
+</head>
+<body>
+  <header>
+    <div class="row">
+      <h1><img src="../icons/32.png" width="27" height="27" alt="">Viewport Lab</h1>
+      <button id="use-tab" class="btn btn-ghost" data-i18n="useTab">Use current tab</button>
+    </div>
+    <form>
+      <input id="address" aria-label="URL" placeholder="Enter a URL to preview" data-i18n-placeholder="urlPlaceholder" autocomplete="off" spellcheck="false" required dir="ltr">
+      <button class="btn-icon" type="submit" aria-label="Preview URL" data-i18n-aria-label="preview">
+        <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </button>
+    </form>
+    <div class="row devices">
+      <select id="preset" aria-label="Preview device"></select>
+      <button class="btn-icon" id="rotate" aria-label="Rotate" title="Rotate" data-i18n-title="frameRotate">
+        <svg viewBox="0 0 24 24"><rect x="7" y="5" width="10" height="14" rx="2" transform="rotate(38 12 12)"/><path d="M2 9a10 10 0 0 1 8-7M2 5v4h4m16 6a10 10 0 0 1-8 7m8-3v-4h-4"/></svg>
+      </button>
+      <button class="btn-icon" id="refresh" aria-label="Reload" title="Reload" data-i18n-title="frameReload">
+        <svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/></svg>
+      </button>
+      <button class="btn-icon" id="launch" aria-label="Show floating device" title="Show floating device" aria-pressed="false" disabled>
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="15" rx="2.5"/><rect x="13" y="8" width="8" height="13" rx="2" fill="var(--bg-surface)"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="canvas" aria-label="Device preview"></main>
+  <footer>
+    <div class="row">
+      <output id="size" dir="ltr"></output>
+      <button class="btn btn-ghost" id="fit"></button>
+    </div>
+    <button class="btn btn-primary" id="compare">
+      <svg viewBox="0 0 24 24"><rect x="2" y="4" width="13" height="14" rx="2"/><rect x="18" y="8" width="4" height="10" rx="1"/></svg>
+      <span data-i18n="workspace">Open full workspace</span>
+    </button>
+  </footer>
+  <div id="notice" role="status"></div>
+  <script type="module" src="sidebar.js"></script>
+</body>
+</html>

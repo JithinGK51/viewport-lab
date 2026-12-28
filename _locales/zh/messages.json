@@ -1,0 +1,260 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "在真实设备框架中并排预览任意网站，在发布前发现响应式设计问题。"
+  },
+  "urlPlaceholder": {
+    "message": "输入要预览的网址…"
+  },
+  "addDevice": {
+    "message": "添加设备"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "darkTheme": {
+    "message": "深色"
+  },
+  "lightTheme": {
+    "message": "浅色"
+  },
+  "reload": {
+    "message": "全部刷新"
+  },
+  "screenshot": {
+    "message": "截取所有框架"
+  },
+  "zoomIn": {
+    "message": "放大"
+  },
+  "zoomOut": {
+    "message": "缩小"
+  },
+  "frameReload": {
+    "message": "刷新"
+  },
+  "frameRotate": {
+    "message": "旋转"
+  },
+  "frameRemove": {
+    "message": "移除"
+  },
+  "frameScreenshot": {
+    "message": "截图"
+  },
+  "frameQuickSwitch": {
+    "message": "切换设备"
+  },
+  "quickAdd": {
+    "message": "快速添加"
+  },
+  "breakpointRuler": {
+    "message": "断点标尺"
+  },
+  "favorites": {
+    "message": "收藏"
+  },
+  "noFavorites": {
+    "message": "暂无收藏 — 点击星标固定设备到此处。"
+  },
+  "search": {
+    "message": "搜索设备…"
+  },
+  "customDevice": {
+    "message": "+ 自定义设备"
+  },
+  "customDeviceName": {
+    "message": "设备名称"
+  },
+  "customDeviceWidth": {
+    "message": "宽度 (px)"
+  },
+  "customDeviceHeight": {
+    "message": "高度 (px)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "添加"
+  },
+  "noFrames": {
+    "message": "暂无设备框架"
+  },
+  "noFramesHint": {
+    "message": "点击“添加设备”开始在多设备上进行多尺寸预览。"
+  },
+  "frameBlocked": {
+    "message": "该网站无法在框架内预览。"
+  },
+  "frameBlockedHint": {
+    "message": "页面拒绝被嵌入。请尝试其他网址或检查混合内容安全限制。"
+  },
+  "website": {
+    "message": "官方网站"
+  },
+  "contactSupport": {
+    "message": "联系与支持"
+  },
+  "helpTitle": {
+    "message": "按键功能说明"
+  },
+  "shortcutsTitle": {
+    "message": "快捷键列表"
+  },
+  "pauseAutoReload": {
+    "message": "暂停自动刷新"
+  },
+  "resumeAutoReload": {
+    "message": "恢复自动刷新"
+  },
+  "syncScroll": {
+    "message": "同步各框架滚动"
+  },
+  "settingsTitle": {
+    "message": "设置"
+  },
+  "appearance": {
+    "message": "外观"
+  },
+  "darkMode": {
+    "message": "深色模式"
+  },
+  "about": {
+    "message": "关于"
+  },
+  "onboarding1Title": {
+    "message": "欢迎使用 Viewport Lab"
+  },
+  "onboarding1Body": {
+    "message": "在真实设备框架中并排预览任意网站，在发布前排查响应式问题。"
+  },
+  "onboarding2Title": {
+    "message": "添加设备框架"
+  },
+  "onboarding2Body": {
+    "message": "点击“添加设备”从手机、平板与显示器中选择，或创建自定义尺寸。"
+  },
+  "onboarding3Title": {
+    "message": "输入网址"
+  },
+  "onboarding3Body": {
+    "message": "在上方地址栏中输入网址并按回车键，所有活动设备框架将立即加载。"
+  },
+  "next": {
+    "message": "下一步"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "skip": {
+    "message": "跳过"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "allDevices": {
+    "message": "全部设备"
+  },
+  "quickSwitch": {
+    "message": "快速切换"
+  },
+  "quickSwitchTitle": {
+    "message": "快速切换预设"
+  },
+  "switchMode": {
+    "message": "切换"
+  },
+  "addMode": {
+    "message": "添加"
+  },
+  "switchActive": {
+    "message": "切换当前设备"
+  },
+  "switchAll": {
+    "message": "切换所有设备"
+  },
+  "switchScopeActive": {
+    "message": "当前"
+  },
+  "switchScopeAll": {
+    "message": "全部"
+  },
+  "activeFrame": {
+    "message": "当前设备"
+  },
+  "syncShort": {
+    "message": "同步滚动"
+  },
+  "captureShort": {
+    "message": "截图"
+  },
+  "openSample": {
+    "message": "打开示例网站"
+  },
+  "fit": {
+    "message": "适应窗口"
+  },
+  "preview": {
+    "message": "预览网址"
+  },
+  "tabsShort": {
+    "message": "标签页"
+  },
+  "chooseTab": {
+    "message": "预览打开的标签页"
+  },
+  "noTabs": {
+    "message": "未找到匹配的标签页"
+  },
+  "frameHint": {
+    "message": "预览不可用。此网站可能禁止嵌入。"
+  },
+  "openWindow": {
+    "message": "打开窗口"
+  },
+  "focusWindow": {
+    "message": "切换窗口"
+  },
+  "windowSize": {
+    "message": "窗口"
+  },
+  "retry": {
+    "message": "重试"
+  },
+  "newTab": {
+    "message": "新标签页"
+  },
+  "showFrame": {
+    "message": "显示框架"
+  },
+  "searchTabs": {
+    "message": "搜索标题或域名"
+  },
+  "openSidebar": {
+    "message": "打开侧边栏"
+  },
+  "useTab": {
+    "message": "使用当前标签页"
+  },
+  "workspace": {
+    "message": "打开完整工作区"
+  },
+  "fitAll": {
+    "message": "适应设备"
+  },
+  "fitWidth": {
+    "message": "适应宽度"
+  },
+  "needSite": {
+    "message": "打开网站或输入网址。"
+  }
+}

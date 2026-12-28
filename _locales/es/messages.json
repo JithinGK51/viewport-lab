@@ -1,0 +1,263 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "Previsualiza cualquier sitio en marcos de dispositivos reales y detecta errores de diseño responsivo."
+  },
+  "urlPlaceholder": {
+    "message": "Introduce una URL para previsualizar…"
+  },
+  "addDevice": {
+    "message": "Añadir dispositivo"
+  },
+  "settings": {
+    "message": "Configuración"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "darkTheme": {
+    "message": "Oscuro"
+  },
+  "lightTheme": {
+    "message": "Claro"
+  },
+  "reload": {
+    "message": "Recargar todo"
+  },
+  "screenshot": {
+    "message": "Capturar todos los marcos"
+  },
+  "zoomIn": {
+    "message": "Acercar"
+  },
+  "zoomOut": {
+    "message": "Alejar"
+  },
+  "frameReload": {
+    "message": "Recargar"
+  },
+  "frameRotate": {
+    "message": "Rotar"
+  },
+  "frameRemove": {
+    "message": "Eliminar"
+  },
+  "frameScreenshot": {
+    "message": "Captura"
+  },
+  "frameQuickSwitch": {
+    "message": "Cambiar dispositivo"
+  },
+  "quickAdd": {
+    "message": "Añadir rápido"
+  },
+  "breakpointRuler": {
+    "message": "Puntos de ruptura"
+  },
+  "favorites": {
+    "message": "Favoritos"
+  },
+  "noFavorites": {
+    "message": "Sin favoritos aún — marca con una estrella para fijarlo aquí."
+  },
+  "search": {
+    "message": "Buscar dispositivos…"
+  },
+  "customDevice": {
+    "message": "+ Dispositivo personalizado"
+  },
+  "customDeviceName": {
+    "message": "Nombre del dispositivo"
+  },
+  "customDeviceWidth": {
+    "message": "Ancho (px)"
+  },
+  "customDeviceHeight": {
+    "message": "Alto (px)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "Añadir personalizado"
+  },
+  "noFrames": {
+    "message": "Aún no hay marcos de dispositivo"
+  },
+  "noFramesHint": {
+    "message": "Haz clic en Añadir dispositivo para empezar a previsualizar en varios dispositivos."
+  },
+  "frameBlocked": {
+    "message": "Este sitio no se puede previsualizar en un marco."
+  },
+  "frameBlockedHint": {
+    "message": "La página no permite ser incrustada. Prueba con otra URL o revisa problemas de contenido mixto."
+  },
+  "website": {
+    "message": "Sitio web"
+  },
+  "contactSupport": {
+    "message": "Contacto y soporte"
+  },
+  "helpTitle": {
+    "message": "Qué hacen los botones"
+  },
+  "shortcutsTitle": {
+    "message": "Atajos de teclado"
+  },
+  "pauseAutoReload": {
+    "message": "Pausar recarga automática"
+  },
+  "resumeAutoReload": {
+    "message": "Reanudar recarga automática"
+  },
+  "syncScroll": {
+    "message": "Sincronizar desplazamiento entre marcos"
+  },
+  "settingsTitle": {
+    "message": "Configuración"
+  },
+  "appearance": {
+    "message": "Apariencia"
+  },
+  "darkMode": {
+    "message": "Modo oscuro"
+  },
+  "about": {
+    "message": "Acerca de"
+  },
+  "onboarding1Title": {
+    "message": "Bienvenido a Viewport Lab"
+  },
+  "onboarding1Body": {
+    "message": "Previsualiza cualquier sitio en marcos reales — lado a lado — para detectar errores antes de lanzar."
+  },
+  "onboarding2Title": {
+    "message": "Añadir marcos"
+  },
+  "onboarding2Body": {
+    "message": "Haz clic en \"Añadir dispositivo\" para elegir entre teléfonos, tabletas y monitores."
+  },
+  "onboarding3Title": {
+    "message": "Introduce una URL"
+  },
+  "onboarding3Body": {
+    "message": "Escribe cualquier URL en la barra superior y pulsa Enter para cargarla en todos los marcos."
+  },
+  "next": {
+    "message": "Siguiente"
+  },
+  "done": {
+    "message": "Listo"
+  },
+  "skip": {
+    "message": "Omitir"
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "allDevices": {
+    "message": "Todos los dispositivos"
+  },
+  "quickSwitch": {
+    "message": "Cambio rápido"
+  },
+  "quickSwitchTitle": {
+    "message": "Cambiar ajuste preestablecido"
+  },
+  "switchMode": {
+    "message": "Cambiar"
+  },
+  "addMode": {
+    "message": "Añadir"
+  },
+  "switchActive": {
+    "message": "Cambiar marco activo"
+  },
+  "switchAll": {
+    "message": "Cambiar todos los marcos"
+  },
+  "switchScopeActive": {
+    "message": "Activo"
+  },
+  "switchScopeAll": {
+    "message": "Todos"
+  },
+  "activeFrame": {
+    "message": "Marco activo"
+  },
+  "resetDefault": {
+    "message": "Restablecer dispositivos predeterminados (Ctrl+Mayús+R)"
+  },
+  "syncShort": {
+    "message": "Sincronizar"
+  },
+  "captureShort": {
+    "message": "Capturar"
+  },
+  "openSample": {
+    "message": "Abrir sitio de ejemplo"
+  },
+  "fit": {
+    "message": "Ajustar vistas"
+  },
+  "preview": {
+    "message": "Previsualizar URL"
+  },
+  "tabsShort": {
+    "message": "Pestañas"
+  },
+  "chooseTab": {
+    "message": "Ver una pestaña abierta"
+  },
+  "noTabs": {
+    "message": "No hay coincidencias"
+  },
+  "frameHint": {
+    "message": "Vista no disponible. El sitio puede bloquearla."
+  },
+  "openWindow": {
+    "message": "Abrir ventana"
+  },
+  "focusWindow": {
+    "message": "Ver ventana"
+  },
+  "windowSize": {
+    "message": "Ventana"
+  },
+  "retry": {
+    "message": "Reintentar"
+  },
+  "newTab": {
+    "message": "Otra pestaña"
+  },
+  "showFrame": {
+    "message": "Ver marco"
+  },
+  "searchTabs": {
+    "message": "Buscar por título o dominio"
+  },
+  "openSidebar": {
+    "message": "Abrir panel lateral"
+  },
+  "useTab": {
+    "message": "Usar pestaña"
+  },
+  "workspace": {
+    "message": "Abrir espacio completo"
+  },
+  "fitAll": {
+    "message": "Ajustar dispositivo"
+  },
+  "fitWidth": {
+    "message": "Ajustar ancho"
+  },
+  "needSite": {
+    "message": "Abre un sitio o escribe su dirección."
+  }
+}

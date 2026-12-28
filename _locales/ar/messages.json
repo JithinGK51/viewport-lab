@@ -1,0 +1,263 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "عاين أي موقع عبر إطارات أجهزة حقيقية واكتشف أخطاء التصميم المتجاوب قبل النشر."
+  },
+  "urlPlaceholder": {
+    "message": "أدخل عنوان URL للمعاينة…"
+  },
+  "addDevice": {
+    "message": "إضافة جهاز"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "theme": {
+    "message": "المظهر"
+  },
+  "language": {
+    "message": "اللغة"
+  },
+  "darkTheme": {
+    "message": "داكن"
+  },
+  "lightTheme": {
+    "message": "فاتح"
+  },
+  "reload": {
+    "message": "إعادة تحميل الكل"
+  },
+  "screenshot": {
+    "message": "التقاط جميع الإطارات"
+  },
+  "zoomIn": {
+    "message": "تكبير"
+  },
+  "zoomOut": {
+    "message": "تصغير"
+  },
+  "frameReload": {
+    "message": "إعادة تحميل"
+  },
+  "frameRotate": {
+    "message": "تدوير"
+  },
+  "frameRemove": {
+    "message": "إزالة"
+  },
+  "frameScreenshot": {
+    "message": "لقطة شاشة"
+  },
+  "frameQuickSwitch": {
+    "message": "تبديل الجهاز"
+  },
+  "quickAdd": {
+    "message": "إضافة سريعة"
+  },
+  "breakpointRuler": {
+    "message": "نقاط التجاوب"
+  },
+  "favorites": {
+    "message": "المفضلة"
+  },
+  "noFavorites": {
+    "message": "لا توجد مفضلات بعد — انقر فوق النجمة لتثبيت جهاز هنا."
+  },
+  "search": {
+    "message": "البحث عن أجهزة…"
+  },
+  "customDevice": {
+    "message": "+ جهاز مخصص"
+  },
+  "customDeviceName": {
+    "message": "اسم الجهاز"
+  },
+  "customDeviceWidth": {
+    "message": "العرض (بكسل)"
+  },
+  "customDeviceHeight": {
+    "message": "الارتفاع (بكسل)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "إضافة"
+  },
+  "noFrames": {
+    "message": "لا توجد إطارات أجهزة بعد"
+  },
+  "noFramesHint": {
+    "message": "انقر فوق \"إضافة جهاز\" لبدء المعاينة عبر أجهزة متعددة."
+  },
+  "frameBlocked": {
+    "message": "تعذر معاينة هذا الموقع داخل الإطار."
+  },
+  "frameBlockedHint": {
+    "message": "الموقع يرفض التضمين. جرب عنوان URL آخر أو تحقق من المحتوى المختلط."
+  },
+  "website": {
+    "message": "الموقع الإلكتروني"
+  },
+  "contactSupport": {
+    "message": "الاتصال والدعم"
+  },
+  "helpTitle": {
+    "message": "وظائف الأزرار"
+  },
+  "shortcutsTitle": {
+    "message": "اختصارات لوحة المفاتيح"
+  },
+  "pauseAutoReload": {
+    "message": "إيقاف التحديث التلقائي مؤقتاً"
+  },
+  "resumeAutoReload": {
+    "message": "استئناف التحديث التلقائي"
+  },
+  "syncScroll": {
+    "message": "مزامنة التمرير بين الإطارات"
+  },
+  "settingsTitle": {
+    "message": "الإعدادات"
+  },
+  "appearance": {
+    "message": "المظهر"
+  },
+  "darkMode": {
+    "message": "الوضع الداكن"
+  },
+  "about": {
+    "message": "حول"
+  },
+  "onboarding1Title": {
+    "message": "مرحباً بك في Viewport Lab"
+  },
+  "onboarding1Body": {
+    "message": "عاين أي موقع عبر إطارات أجهزة حقيقية جنباً إلى جنب لاكتشاف الأخطاء."
+  },
+  "onboarding2Title": {
+    "message": "إضافة إطارات الأجهزة"
+  },
+  "onboarding2Body": {
+    "message": "انقر على \"إضافة جهاز\" للاختيار من الهواتف والأجهزة اللوحية والشاشات."
+  },
+  "onboarding3Title": {
+    "message": "أدخل عنوان URL"
+  },
+  "onboarding3Body": {
+    "message": "اكتب أي عنوان في الشريط واضغط Enter لتحميله في جميع الإطارات فوراً."
+  },
+  "next": {
+    "message": "التالي"
+  },
+  "done": {
+    "message": "تم"
+  },
+  "skip": {
+    "message": "تخطي"
+  },
+  "close": {
+    "message": "إغلاق"
+  },
+  "allDevices": {
+    "message": "جميع الأجهزة"
+  },
+  "quickSwitch": {
+    "message": "تبديل سريع"
+  },
+  "quickSwitchTitle": {
+    "message": "تبديل الإعداد المسبق"
+  },
+  "switchMode": {
+    "message": "تبديل"
+  },
+  "addMode": {
+    "message": "إضافة"
+  },
+  "switchActive": {
+    "message": "تبديل الإطار النشط"
+  },
+  "switchAll": {
+    "message": "تبديل جميع الإطارات"
+  },
+  "switchScopeActive": {
+    "message": "النشط"
+  },
+  "switchScopeAll": {
+    "message": "الكل"
+  },
+  "activeFrame": {
+    "message": "الإطار النشط"
+  },
+  "resetDefault": {
+    "message": "إعادة الضبط إلى الأجهزة الافتراضية (Ctrl+Shift+R)"
+  },
+  "syncShort": {
+    "message": "مزامنة التمرير"
+  },
+  "captureShort": {
+    "message": "التقاط"
+  },
+  "openSample": {
+    "message": "فتح الموقع التجريبي"
+  },
+  "fit": {
+    "message": "ملاءمة المعاينات"
+  },
+  "preview": {
+    "message": "معاينة الرابط"
+  },
+  "tabsShort": {
+    "message": "التبويبات"
+  },
+  "chooseTab": {
+    "message": "معاينة تبويب مفتوح"
+  },
+  "noTabs": {
+    "message": "لا نتائج مطابقة"
+  },
+  "frameHint": {
+    "message": "المعاينة غير متاحة. قد يمنع الموقع التضمين."
+  },
+  "openWindow": {
+    "message": "فتح نافذة"
+  },
+  "focusWindow": {
+    "message": "عرض النافذة"
+  },
+  "windowSize": {
+    "message": "النافذة"
+  },
+  "retry": {
+    "message": "إعادة المحاولة"
+  },
+  "newTab": {
+    "message": "تبويب جديد"
+  },
+  "showFrame": {
+    "message": "عرض الإطار"
+  },
+  "searchTabs": {
+    "message": "ابحث بالعنوان أو النطاق"
+  },
+  "openSidebar": {
+    "message": "فتح الشريط الجانبي"
+  },
+  "useTab": {
+    "message": "التبويب الحالي"
+  },
+  "workspace": {
+    "message": "فتح مساحة العمل"
+  },
+  "fitAll": {
+    "message": "عرض الجهاز"
+  },
+  "fitWidth": {
+    "message": "ملاءمة العرض"
+  },
+  "needSite": {
+    "message": "افتح موقعًا أو أدخل عنوانه."
+  }
+}

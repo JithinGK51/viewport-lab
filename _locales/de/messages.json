@@ -1,0 +1,263 @@
+{
+  "extName": {
+    "message": "Viewport Lab"
+  },
+  "extDescription": {
+    "message": "Vorschau jeder Website in echten Geräterahmen anzeigen und Responsive-Bugs vor dem Release finden."
+  },
+  "urlPlaceholder": {
+    "message": "URL zur Vorschau eingeben…"
+  },
+  "addDevice": {
+    "message": "Gerät hinzufügen"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "theme": {
+    "message": "Design"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "darkTheme": {
+    "message": "Dunkel"
+  },
+  "lightTheme": {
+    "message": "Hell"
+  },
+  "reload": {
+    "message": "Alle neu laden"
+  },
+  "screenshot": {
+    "message": "Alle Rahmen erfassen"
+  },
+  "zoomIn": {
+    "message": "Vergrößern"
+  },
+  "zoomOut": {
+    "message": "Verkleinern"
+  },
+  "frameReload": {
+    "message": "Neu laden"
+  },
+  "frameRotate": {
+    "message": "Drehen"
+  },
+  "frameRemove": {
+    "message": "Entfernen"
+  },
+  "frameScreenshot": {
+    "message": "Screenshot"
+  },
+  "frameQuickSwitch": {
+    "message": "Gerät wechseln"
+  },
+  "quickAdd": {
+    "message": "Schnell hinzufügen"
+  },
+  "breakpointRuler": {
+    "message": "Breakpoints"
+  },
+  "favorites": {
+    "message": "Favoriten"
+  },
+  "noFavorites": {
+    "message": "Noch keine Favoriten — mit Stern markieren, um ein Gerät hier anzuheften."
+  },
+  "search": {
+    "message": "Geräte suchen…"
+  },
+  "customDevice": {
+    "message": "+ Benutzerdefiniertes Gerät"
+  },
+  "customDeviceName": {
+    "message": "Gerätename"
+  },
+  "customDeviceWidth": {
+    "message": "Breite (px)"
+  },
+  "customDeviceHeight": {
+    "message": "Höhe (px)"
+  },
+  "customDeviceDpr": {
+    "message": "DPR"
+  },
+  "addCustom": {
+    "message": "Hinzufügen"
+  },
+  "noFrames": {
+    "message": "Noch keine Geräterahmen vorhanden"
+  },
+  "noFramesHint": {
+    "message": "Klicke auf Gerät hinzufügen, um die Vorschau auf mehreren Geräten zu starten."
+  },
+  "frameBlocked": {
+    "message": "Diese Website kann nicht im Rahmen angezeigt werden."
+  },
+  "frameBlockedHint": {
+    "message": "Die Website verweigert die Einbettung. Versuche eine andere URL oder prüfe auf Mixed Content."
+  },
+  "website": {
+    "message": "Webseite"
+  },
+  "contactSupport": {
+    "message": "Kontakt & Support"
+  },
+  "helpTitle": {
+    "message": "Tastenübersicht"
+  },
+  "shortcutsTitle": {
+    "message": "Tastaturkürzel"
+  },
+  "pauseAutoReload": {
+    "message": "Auto-Reload anhalten"
+  },
+  "resumeAutoReload": {
+    "message": "Auto-Reload fortsetzen"
+  },
+  "syncScroll": {
+    "message": "Scrollen zwischen Rahmen synchronisieren"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "appearance": {
+    "message": "Erscheinungsbild"
+  },
+  "darkMode": {
+    "message": "Dunkelmodus"
+  },
+  "about": {
+    "message": "Über"
+  },
+  "onboarding1Title": {
+    "message": "Willkommen bei Viewport Lab"
+  },
+  "onboarding1Body": {
+    "message": "Vorschau jeder Seite auf echten Geräterahmen nebeneinander, um Responsive-Bugs zu finden."
+  },
+  "onboarding2Title": {
+    "message": "Geräterahmen hinzufügen"
+  },
+  "onboarding2Body": {
+    "message": "Klicke auf \"Gerät hinzufügen\", um Handys, Tablets und Monitore auszuwählen."
+  },
+  "onboarding3Title": {
+    "message": "URL eingeben"
+  },
+  "onboarding3Body": {
+    "message": "Tippe eine URL in die Adressleiste und drücke Enter — alle aktiven Rahmen laden sofort."
+  },
+  "next": {
+    "message": "Weiter"
+  },
+  "done": {
+    "message": "Fertig"
+  },
+  "skip": {
+    "message": "Überspringen"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "allDevices": {
+    "message": "Alle Geräte"
+  },
+  "quickSwitch": {
+    "message": "Schnellwechsel"
+  },
+  "quickSwitchTitle": {
+    "message": "Voreinstellung wechseln"
+  },
+  "switchMode": {
+    "message": "Wechseln"
+  },
+  "addMode": {
+    "message": "Hinzufügen"
+  },
+  "switchActive": {
+    "message": "Aktiven Rahmen wechseln"
+  },
+  "switchAll": {
+    "message": "Alle Rahmen wechseln"
+  },
+  "switchScopeActive": {
+    "message": "Aktiv"
+  },
+  "switchScopeAll": {
+    "message": "Alle"
+  },
+  "activeFrame": {
+    "message": "Aktiver Rahmen"
+  },
+  "resetDefault": {
+    "message": "Auf Standardgeräte zurücksetzen (Strg+Umschalt+R)"
+  },
+  "syncShort": {
+    "message": "Scrollen koppeln"
+  },
+  "captureShort": {
+    "message": "Aufnehmen"
+  },
+  "openSample": {
+    "message": "Beispielseite öffnen"
+  },
+  "fit": {
+    "message": "Vorschauen einpassen"
+  },
+  "preview": {
+    "message": "URL anzeigen"
+  },
+  "tabsShort": {
+    "message": "Tabs"
+  },
+  "chooseTab": {
+    "message": "Offenen Tab anzeigen"
+  },
+  "noTabs": {
+    "message": "Keine passenden Tabs"
+  },
+  "frameHint": {
+    "message": "Vorschau nicht verfügbar. Die Seite blockiert eventuell die Einbettung."
+  },
+  "openWindow": {
+    "message": "Fenster öffnen"
+  },
+  "focusWindow": {
+    "message": "Zum Fenster"
+  },
+  "windowSize": {
+    "message": "Fenster"
+  },
+  "retry": {
+    "message": "Erneut"
+  },
+  "newTab": {
+    "message": "Neuer Tab"
+  },
+  "showFrame": {
+    "message": "Frame zeigen"
+  },
+  "searchTabs": {
+    "message": "Titel oder Domain suchen"
+  },
+  "openSidebar": {
+    "message": "Seitenleiste öffnen"
+  },
+  "useTab": {
+    "message": "Aktueller Tab"
+  },
+  "workspace": {
+    "message": "Arbeitsbereich öffnen"
+  },
+  "fitAll": {
+    "message": "Einpassen"
+  },
+  "fitWidth": {
+    "message": "Breite anpassen"
+  },
+  "needSite": {
+    "message": "Öffne eine Website oder gib die Adresse ein."
+  }
+}
